@@ -27,13 +27,13 @@ Our web logs and other records are stored indefinitely.
 
 Although we make good-faith efforts to store the information in a secure operating environment that is not available to the public, we cannot guarantee complete security.
 
-4. Circumstances in which Wonder Wander may release information
+**4. Circumstances in which Wonder Wander may release information**
 
 Wonder Wander may disclose information about its users if required to do so by law or in the good-faith belief that such disclosure is reasonably necessary to respond to subpoenas, court orders, or other legal process.
 
 Wonder Wander may also disclose information about its users to law enforcement officers or others, in the good-faith belief that such disclosure is reasonably necessary to: enforce our Terms of Use; respond to claims that any posting or other content violates the rights of third-parties; or protect the rights, property, or personal safety of Wonder Wander, its users or the general public.
 
-6. Feedback
+**5. Feedback**
 
 Please [contact us](mailto:team@wonderwander.art) to share your feedback.
 
